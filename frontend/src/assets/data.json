@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "iPhone 16 Review",
+    "description": "Apple’s newest iPhone with A18 chip...",
+    "image": "https://picsum.photos/300/200?random=1"
+  },
+  {
+    "id": 2,
+    "title": "Samsung S24 Ultra",
+    "description": "Samsung flagship with 200MP camera...",
+    "image": "https://picsum.photos/300/200?random=2"
+  },
+  {
+    "id": 3,
+    "title": "MacBook M4 Pro",
+    "description": "Next generation M4 performance...",
+    "image": "https://picsum.photos/300/200?random=3"
+  },
+  {
+    "id": 4,
+    "title": "Sony WH-1000XM6",
+    "description": "Top-tier noise cancelling headphones...",
+    "image": "https://picsum.photos/300/200?random=4"
+  },
+  {
+   "id": 5,
+    "title": "MSI-sword",
+    "description": "Top-tier noise cancelling headphones...",
+    "image": "https://picsum.photos/300/200?random=4" 
+  }
+]
